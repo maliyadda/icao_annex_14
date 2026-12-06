@@ -1,0 +1,816 @@
+{
+ "source": "Sri Lanka eAIP AIRAC 2026-11-26, AD 2 pages (AD 2.2, 2.10, 2.12, 2.13, 2.14, 2.19, 2.24)",
+ "datum_notes": "Horizontal WGS-84. Elevations in metres above MSL. Ellipsoid height = MSL height + geoid undulation (N about -97 to -99 m here), so phone GPS altitude must be corrected by about +98 m.",
+ "rule_set": "ICAO Annex 14 Vol I 8th ed. Tables 4-1 and 4-2",
+ "runway_end_coordinates": "Not published in AIP; take as opposite-end threshold (no displaced thresholds: TORA = LDA = runway length).",
+ "aerodromes": [
+  {
+   "icao": "VCBI",
+   "name": "Katunayake / Bandaranaike International Airport Colombo",
+   "arp": {
+    "lat_dms": "071049N",
+    "lon_dms": "0795307E",
+    "lat": 7.18027778,
+    "lon": 79.88527778
+   },
+   "elevation_m_msl": 9,
+   "ref_temp_c": 29.7,
+   "geoid_undulation_m": -98,
+   "magvar": "2W (2024)",
+   "traffic": "IFR, VFR",
+   "code_number": 4,
+   "code_number_basis": "Confirmed by user 2026-12-06",
+   "code_letter": "E",
+   "obstacles_ad_2_10": "None listed; Area 2/3 obstacles in separate dataset at www.aimsrilanka.lk dataSet.php",
+   "runways": [
+    {
+     "designation": "04/22",
+     "length_m": 3350,
+     "width_m": 45,
+     "shoulders_m": 15,
+     "strip_length_m": 3470,
+     "strip_width_m": 200,
+     "ends": [
+      {
+       "designator": "04",
+       "true_bearing_deg": 37.54,
+       "threshold": {
+        "lat_dms": "071009.08N",
+        "lon_dms": "0795228.51E",
+        "lat": 7.16918889,
+        "lon": 79.87458611
+       },
+       "threshold_elev_m_msl": 7.56,
+       "tdz_elev_m_msl": 8.06,
+       "geoid_undulation_m": -98.3,
+       "stopway": "NIL",
+       "clearway": "260 x 180",
+       "toda_m": 3610,
+       "classification": "Precision approach CAT I",
+       "approaches_published": "ILS CAT I (IKW), RNP, DVOR/DME",
+       "approach_surfaces_table_4_1": {
+        "conical_slope": 0.05,
+        "conical_height": 100,
+        "ih_height": 45,
+        "ih_radius": 4000,
+        "inner_app_width": 120,
+        "inner_app_dist_thr": 60,
+        "inner_app_len": 900,
+        "inner_app_slope": 0.02,
+        "app_inner_edge": 280,
+        "app_dist_thr": 60,
+        "app_div": 0.15,
+        "app_s1_len": 3000,
+        "app_s1_slope": 0.02,
+        "app_s2_len": 3600,
+        "app_s2_slope": 0.025,
+        "app_hz_len": 8400,
+        "app_total_len": 15000,
+        "transitional_slope": 0.143,
+        "inner_transitional_slope": 0.333,
+        "balked_inner_edge": 120,
+        "balked_dist_thr": "1800 m or end of runway, whichever is less",
+        "balked_div": 0.1,
+        "balked_slope": 0.0333
+       },
+       "takeoff_climb_table_4_2": {
+        "inner_edge": 180,
+        "dist_from_rwy_end": 60,
+        "div": 0.125,
+        "final_width": 1200,
+        "final_width_turning": 1800,
+        "length": 15000,
+        "slope": 0.02
+       }
+      },
+      {
+       "designator": "22",
+       "true_bearing_deg": 217.54,
+       "threshold": {
+        "lat_dms": "071135.68N",
+        "lon_dms": "0795334.87E",
+        "lat": 7.19324444,
+        "lon": 79.89301944
+       },
+       "threshold_elev_m_msl": 8.31,
+       "tdz_elev_m_msl": 9.16,
+       "geoid_undulation_m": -98.3,
+       "stopway": "NIL",
+       "clearway": "289 x 180",
+       "toda_m": 3639,
+       "classification": "Precision approach CAT I",
+       "approaches_published": "ILS CAT I (IKE), RNP, DVOR/DME",
+       "approach_surfaces_table_4_1": {
+        "conical_slope": 0.05,
+        "conical_height": 100,
+        "ih_height": 45,
+        "ih_radius": 4000,
+        "inner_app_width": 120,
+        "inner_app_dist_thr": 60,
+        "inner_app_len": 900,
+        "inner_app_slope": 0.02,
+        "app_inner_edge": 280,
+        "app_dist_thr": 60,
+        "app_div": 0.15,
+        "app_s1_len": 3000,
+        "app_s1_slope": 0.02,
+        "app_s2_len": 3600,
+        "app_s2_slope": 0.025,
+        "app_hz_len": 8400,
+        "app_total_len": 15000,
+        "transitional_slope": 0.143,
+        "inner_transitional_slope": 0.333,
+        "balked_inner_edge": 120,
+        "balked_dist_thr": "1800 m or end of runway, whichever is less",
+        "balked_div": 0.1,
+        "balked_slope": 0.0333
+       },
+       "takeoff_climb_table_4_2": {
+        "inner_edge": 180,
+        "dist_from_rwy_end": 60,
+        "div": 0.125,
+        "final_width": 1200,
+        "final_width_turning": 1800,
+        "length": 15000,
+        "slope": 0.02
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "icao": "VCRI",
+   "name": "Mattala Rajapaksa International Airport",
+   "arp": {
+    "lat_dms": "061704N",
+    "lon_dms": "0810727E",
+    "lat": 6.28444444,
+    "lon": 81.12416667
+   },
+   "elevation_m_msl": 48,
+   "ref_temp_c": 31,
+   "geoid_undulation_m": -97,
+   "magvar": "2W (2024)",
+   "traffic": "IFR, VFR",
+   "code_number": 4,
+   "code_number_basis": "Confirmed by user 2026-12-06",
+   "code_letter": "F",
+   "obstacles_ad_2_10": "Shown on AOC and IAC; Area 2/3 dataset at www.aimsrilanka.lk/dataSet.php",
+   "runways": [
+    {
+     "designation": "05/23",
+     "length_m": 3500,
+     "width_m": 60,
+     "shoulders_m": 7.5,
+     "strip_length_m": 3620,
+     "strip_width_m": 300,
+     "ends": [
+      {
+       "designator": "05",
+       "true_bearing_deg": 45.8,
+       "threshold": {
+        "lat_dms": "061624.53N",
+        "lon_dms": "0810645.88E",
+        "lat": 6.27348056,
+        "lon": 81.11274444
+       },
+       "threshold_elev_m_msl": 41.5,
+       "tdz_elev_m_msl": null,
+       "geoid_undulation_m": -97.5,
+       "stopway": "NIL",
+       "clearway": "300 x 150",
+       "toda_m": 3800,
+       "classification": "Non-precision approach",
+       "approaches_published": "RNP, DVOR/DME",
+       "approach_surfaces_table_4_1": {
+        "conical_slope": 0.05,
+        "conical_height": 100,
+        "ih_height": 45,
+        "ih_radius": 4000,
+        "app_inner_edge": 280,
+        "app_dist_thr": 60,
+        "app_div": 0.15,
+        "app_s1_len": 3000,
+        "app_s1_slope": 0.02,
+        "app_s2_len": 3600,
+        "app_s2_slope": 0.025,
+        "app_hz_len": 8400,
+        "app_total_len": 15000,
+        "transitional_slope": 0.143
+       },
+       "takeoff_climb_table_4_2": {
+        "inner_edge": 180,
+        "dist_from_rwy_end": 60,
+        "div": 0.125,
+        "final_width": 1200,
+        "final_width_turning": 1800,
+        "length": 15000,
+        "slope": 0.02
+       }
+      },
+      {
+       "designator": "23",
+       "true_bearing_deg": 225.8,
+       "threshold": {
+        "lat_dms": "061743.62N",
+        "lon_dms": "0810807.84E",
+        "lat": 6.29545,
+        "lon": 81.13551111
+       },
+       "threshold_elev_m_msl": 48.5,
+       "tdz_elev_m_msl": null,
+       "geoid_undulation_m": -97.5,
+       "stopway": "NIL",
+       "clearway": "300 x 150",
+       "toda_m": 3800,
+       "classification": "Precision approach CAT I",
+       "approaches_published": "ILS/DME CAT I (IME), RNP, DVOR/DME",
+       "approach_surfaces_table_4_1": {
+        "conical_slope": 0.05,
+        "conical_height": 100,
+        "ih_height": 45,
+        "ih_radius": 4000,
+        "inner_app_width": 140,
+        "inner_app_dist_thr": 60,
+        "inner_app_len": 900,
+        "inner_app_slope": 0.02,
+        "app_inner_edge": 280,
+        "app_dist_thr": 60,
+        "app_div": 0.15,
+        "app_s1_len": 3000,
+        "app_s1_slope": 0.02,
+        "app_s2_len": 3600,
+        "app_s2_slope": 0.025,
+        "app_hz_len": 8400,
+        "app_total_len": 15000,
+        "transitional_slope": 0.143,
+        "inner_transitional_slope": 0.333,
+        "balked_inner_edge": 140,
+        "balked_dist_thr": "1800 m or end of runway, whichever is less",
+        "balked_div": 0.1,
+        "balked_slope": 0.0333,
+        "note": "Code letter F: 140 m per Table 4-1 note e (120 m allowed if F aeroplanes have digital avionics steering commands for go-around)"
+       },
+       "takeoff_climb_table_4_2": {
+        "inner_edge": 180,
+        "dist_from_rwy_end": 60,
+        "div": 0.125,
+        "final_width": 1200,
+        "final_width_turning": 1800,
+        "length": 15000,
+        "slope": 0.02
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "icao": "VCCC",
+   "name": "Colombo International Airport Ratmalana",
+   "arp": {
+    "lat_dms": "064923N",
+    "lon_dms": "0795306E",
+    "lat": 6.82305556,
+    "lon": 79.885
+   },
+   "elevation_m_msl": 7,
+   "ref_temp_c": 30.2,
+   "geoid_undulation_m": -98.52,
+   "magvar": "2W (2024)",
+   "traffic": "VFR",
+   "code_number": 3,
+   "code_number_basis": "Confirmed by user 2026-12-06",
+   "code_letter": "C",
+   "obstacles_ad_2_10": [
+    {
+     "id": "CC_A2B_001",
+     "type": "Tree",
+     "position": {
+      "lat_dms": "064858.10N",
+      "lon_dms": "0795300.60E",
+      "lat": 6.81613889,
+      "lon": 79.8835
+     },
+     "top_elev_m_msl": 18.8,
+     "height_agl_m": 9.2,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A2B_002",
+     "type": "Tree",
+     "position": {
+      "lat_dms": "064850.00N",
+      "lon_dms": "0795254.70E",
+      "lat": 6.81388889,
+      "lon": 79.88186111
+     },
+     "top_elev_m_msl": 20.4,
+     "height_agl_m": 13.7,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A2B_003",
+     "type": "Tree",
+     "position": {
+      "lat_dms": "064850.80N",
+      "lon_dms": "0795245.60E",
+      "lat": 6.81411111,
+      "lon": 79.87933333
+     },
+     "top_elev_m_msl": 23.6,
+     "height_agl_m": 15.1,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A2B_004",
+     "type": "Tree",
+     "position": {
+      "lat_dms": "064834.80N",
+      "lon_dms": "0795246.10E",
+      "lat": 6.80966667,
+      "lon": 79.87947222
+     },
+     "top_elev_m_msl": 29.9,
+     "height_agl_m": 22.9,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A2B_005",
+     "type": "Building",
+     "position": {
+      "lat_dms": "065007.20N",
+      "lon_dms": "0795348.50E",
+      "lat": 6.83533333,
+      "lon": 79.89680556
+     },
+     "top_elev_m_msl": 21.8,
+     "height_agl_m": 10.8,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A2B_006",
+     "type": "Building",
+     "position": {
+      "lat_dms": "065010.80N",
+      "lon_dms": "0795350.40E",
+      "lat": 6.83633333,
+      "lon": 79.89733333
+     },
+     "top_elev_m_msl": 25.1,
+     "height_agl_m": 14.6,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A2B_007",
+     "type": "Building",
+     "position": {
+      "lat_dms": "065013.90N",
+      "lon_dms": "0795346.60E",
+      "lat": 6.83719444,
+      "lon": 79.89627778
+     },
+     "top_elev_m_msl": 27.3,
+     "height_agl_m": 15,
+     "remarks": "Cemetery chimney"
+    },
+    {
+     "id": "CC_A2B_008",
+     "type": "Tree",
+     "position": {
+      "lat_dms": "065018.70N",
+      "lon_dms": "0795343.40E",
+      "lat": 6.83852778,
+      "lon": 79.89538889
+     },
+     "top_elev_m_msl": 30,
+     "height_agl_m": 13.5,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A2B_009",
+     "type": "Building",
+     "position": {
+      "lat_dms": "065109.10N",
+      "lon_dms": "0795412.70E",
+      "lat": 6.85252778,
+      "lon": 79.90352778
+     },
+     "top_elev_m_msl": 55.1,
+     "height_agl_m": 36.6,
+     "remarks": "Sri J'Pura University building"
+    },
+    {
+     "id": "CC_A2C_001",
+     "type": "Antenna",
+     "position": {
+      "lat_dms": "064905.20N",
+      "lon_dms": "0795257.10E",
+      "lat": 6.81811111,
+      "lon": 79.88252778
+     },
+     "top_elev_m_msl": 25.9,
+     "height_agl_m": 16.1,
+     "remarks": "Mast at RWY04 end"
+    },
+    {
+     "id": "CC_A2C_002",
+     "type": "Building",
+     "position": {
+      "lat_dms": "064850.40N",
+      "lon_dms": "0795248.80E",
+      "lat": 6.814,
+      "lon": 79.88022222
+     },
+     "top_elev_m_msl": 13.5,
+     "height_agl_m": 5.6,
+     "remarks": "Agriculture Department building"
+    },
+    {
+     "id": "CC_A2C_003",
+     "type": "Tower",
+     "position": {
+      "lat_dms": "064925.20N",
+      "lon_dms": "0795334.40E",
+      "lat": 6.82366667,
+      "lon": 79.89288889
+     },
+     "top_elev_m_msl": 51.7,
+     "height_agl_m": 49.3,
+     "remarks": "SLAF COM Tower"
+    },
+    {
+     "id": "CC_A2C_004",
+     "type": "Building",
+     "position": {
+      "lat_dms": "064933.10N",
+      "lon_dms": "0795425.60E",
+      "lat": 6.82586111,
+      "lon": 79.90711111
+     },
+     "top_elev_m_msl": 63.2,
+     "height_agl_m": 49.6,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A2C_005",
+     "type": "Antenna",
+     "position": {
+      "lat_dms": "064947.70N",
+      "lon_dms": "0795259.50E",
+      "lat": 6.82991667,
+      "lon": 79.88319444
+     },
+     "top_elev_m_msl": 32.1,
+     "height_agl_m": 23.8,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A2C_006",
+     "type": "Antenna",
+     "position": {
+      "lat_dms": "064946.00N",
+      "lon_dms": "0795258.30E",
+      "lat": 6.82944444,
+      "lon": 79.88286111
+     },
+     "top_elev_m_msl": 44.6,
+     "height_agl_m": 37.5,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A3_001",
+     "type": "Antenna",
+     "position": {
+      "lat_dms": "064853.70N",
+      "lon_dms": "0795257.20E",
+      "lat": 6.81491667,
+      "lon": 79.88255556
+     },
+     "top_elev_m_msl": 19.1,
+     "height_agl_m": 12.7,
+     "remarks": "SLAF mast at RWY04 end"
+    },
+    {
+     "id": "CC_A3_002",
+     "type": "Building",
+     "position": {
+      "lat_dms": "064901.10N",
+      "lon_dms": "0795302.10E",
+      "lat": 6.81697222,
+      "lon": 79.88391667
+     },
+     "top_elev_m_msl": 15,
+     "height_agl_m": 7.7,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A3_003",
+     "type": "Building",
+     "position": {
+      "lat_dms": "064900.70N",
+      "lon_dms": "0795301.90E",
+      "lat": 6.81686111,
+      "lon": 79.88386111
+     },
+     "top_elev_m_msl": 10.9,
+     "height_agl_m": 4.3,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A3_004",
+     "type": "Building",
+     "position": {
+      "lat_dms": "064858.90N",
+      "lon_dms": "0795300.60E",
+      "lat": 6.81636111,
+      "lon": 79.8835
+     },
+     "top_elev_m_msl": 9.2,
+     "height_agl_m": 2.7,
+     "remarks": ""
+    },
+    {
+     "id": "CC_A3_005",
+     "type": "Antenna",
+     "position": {
+      "lat_dms": "064916.60N",
+      "lon_dms": "0795321.30E",
+      "lat": 6.82127778,
+      "lon": 79.88925
+     },
+     "top_elev_m_msl": 40.2,
+     "height_agl_m": 36.4,
+     "remarks": "Antenna near MET Office"
+    },
+    {
+     "id": "CC_A3_006",
+     "type": "Antenna",
+     "position": {
+      "lat_dms": "064916.40N",
+      "lon_dms": "0795321.70E",
+      "lat": 6.82122222,
+      "lon": 79.88936111
+     },
+     "top_elev_m_msl": 71.3,
+     "height_agl_m": 67,
+     "remarks": "Antenna near MET Office"
+    },
+    {
+     "id": "CC_A3_007",
+     "type": "Tank",
+     "position": {
+      "lat_dms": "064908.30N",
+      "lon_dms": "0795310.40E",
+      "lat": 6.81897222,
+      "lon": 79.88622222
+     },
+     "top_elev_m_msl": 15.1,
+     "height_agl_m": 9,
+     "remarks": "Water tank"
+    }
+   ],
+   "runways": [
+    {
+     "designation": "04/22",
+     "length_m": 1400,
+     "width_m": 30,
+     "shoulders_m": 6,
+     "strip_length_m": 1520,
+     "strip_width_m": 150,
+     "ends": [
+      {
+       "designator": "04",
+       "true_bearing_deg": 32.42,
+       "threshold": {
+        "lat_dms": "064904.08N",
+        "lon_dms": "0795300.65E",
+        "lat": 6.8178,
+        "lon": 79.88351389
+       },
+       "threshold_elev_m_msl": 7.01,
+       "tdz_elev_m_msl": null,
+       "geoid_undulation_m": -98.52,
+       "stopway": "NIL",
+       "clearway": "NIL",
+       "toda_m": 1400,
+       "classification": "Non-instrument",
+       "approaches_published": "Visual only",
+       "approach_surfaces_table_4_1": {
+        "conical_slope": 0.05,
+        "conical_height": 75,
+        "ih_height": 45,
+        "ih_radius": 4000,
+        "app_inner_edge": 150,
+        "app_dist_thr": 60,
+        "app_div": 0.1,
+        "app_s1_len": 3000,
+        "app_s1_slope": 0.0333,
+        "transitional_slope": 0.143
+       },
+       "takeoff_climb_table_4_2": {
+        "inner_edge": 180,
+        "dist_from_rwy_end": 60,
+        "div": 0.125,
+        "final_width": 1200,
+        "final_width_turning": 1800,
+        "length": 15000,
+        "slope": 0.02
+       }
+      },
+      {
+       "designator": "22",
+       "true_bearing_deg": 212.42,
+       "threshold": {
+        "lat_dms": "064942.59N",
+        "lon_dms": "0795325.02E",
+        "lat": 6.82849722,
+        "lon": 79.89028333
+       },
+       "threshold_elev_m_msl": 2.52,
+       "tdz_elev_m_msl": null,
+       "geoid_undulation_m": -98.61,
+       "stopway": "NIL",
+       "clearway": "NIL",
+       "toda_m": 1400,
+       "classification": "Non-instrument",
+       "approaches_published": "Visual only",
+       "approach_surfaces_table_4_1": {
+        "conical_slope": 0.05,
+        "conical_height": 75,
+        "ih_height": 45,
+        "ih_radius": 4000,
+        "app_inner_edge": 150,
+        "app_dist_thr": 60,
+        "app_div": 0.1,
+        "app_s1_len": 3000,
+        "app_s1_slope": 0.0333,
+        "transitional_slope": 0.143
+       },
+       "takeoff_climb_table_4_2": {
+        "inner_edge": 180,
+        "dist_from_rwy_end": 60,
+        "div": 0.125,
+        "final_width": 1200,
+        "final_width_turning": 1800,
+        "length": 15000,
+        "slope": 0.02
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "icao": "VCCJ",
+   "name": "Jaffna International Airport (Kankesanturai)",
+   "arp": {
+    "lat_dms": "094732N",
+    "lon_dms": "0800412E",
+    "lat": 9.79222222,
+    "lon": 80.07
+   },
+   "elevation_m_msl": 10,
+   "ref_temp_c": 31.2,
+   "geoid_undulation_m": -97.8,
+   "magvar": "2W (2024)",
+   "traffic": "VFR",
+   "code_number": 3,
+   "code_number_basis": "ASSUMED 3 from 1400 m runway; not yet confirmed",
+   "code_letter": "UNKNOWN (user 2026-12-06)",
+   "obstacles_ad_2_10": [
+    {
+     "id": "CJ_2C_001",
+     "type": "Antenna",
+     "position": {
+      "lat_dms": "094723.34N",
+      "lon_dms": "0800417.75E",
+      "lat": 9.78981667,
+      "lon": 80.07159722
+     },
+     "top_elev_m_msl": 35,
+     "height_agl_m": 26,
+     "remarks": "COM antenna"
+    },
+    {
+     "id": "CJ_2C_002",
+     "type": "Antenna",
+     "position": {
+      "lat_dms": "094746.09N",
+      "lon_dms": "0800447.97E",
+      "lat": 9.79613611,
+      "lon": 80.07999167
+     },
+     "top_elev_m_msl": 82.6,
+     "height_agl_m": 73,
+     "remarks": ""
+    },
+    {
+     "id": "CJ_2C_003",
+     "type": "Antenna",
+     "position": {
+      "lat_dms": "094739.73N",
+      "lon_dms": "0800449.09E",
+      "lat": 9.79436944,
+      "lon": 80.08030278
+     },
+     "top_elev_m_msl": 88.6,
+     "height_agl_m": 80,
+     "remarks": ""
+    }
+   ],
+   "runways": [
+    {
+     "designation": "05/23",
+     "length_m": 1400,
+     "width_m": 30,
+     "shoulders_m": 7.5,
+     "strip_length_m": 2389,
+     "strip_width_m": 150,
+     "remarks": "AD 2.13 declared distances not published. RWY23 stopway 869 x 30 available for military aircraft only.",
+     "ends": [
+      {
+       "designator": "05",
+       "true_bearing_deg": 45.79,
+       "threshold": {
+        "lat_dms": "094726.43N",
+        "lon_dms": "0800405.96E",
+        "lat": 9.790675,
+        "lon": 80.06832222
+       },
+       "threshold_elev_m_msl": 10.14,
+       "tdz_elev_m_msl": null,
+       "geoid_undulation_m": -97.79,
+       "stopway": "NIL",
+       "clearway": "150 x 150",
+       "toda_m": null,
+       "classification": "Non-instrument",
+       "approaches_published": "Visual only",
+       "approach_surfaces_table_4_1": {
+        "conical_slope": 0.05,
+        "conical_height": 75,
+        "ih_height": 45,
+        "ih_radius": 4000,
+        "app_inner_edge": 150,
+        "app_dist_thr": 60,
+        "app_div": 0.1,
+        "app_s1_len": 3000,
+        "app_s1_slope": 0.0333,
+        "transitional_slope": 0.143
+       },
+       "takeoff_climb_table_4_2": {
+        "inner_edge": 180,
+        "dist_from_rwy_end": 60,
+        "div": 0.125,
+        "final_width": 1200,
+        "final_width_turning": 1800,
+        "length": 15000,
+        "slope": 0.02
+       }
+      },
+      {
+       "designator": "23",
+       "true_bearing_deg": 225.79,
+       "threshold": {
+        "lat_dms": "094758.27N",
+        "lon_dms": "0800438.83E",
+        "lat": 9.79951944,
+        "lon": 80.07745278
+       },
+       "threshold_elev_m_msl": 8.2,
+       "tdz_elev_m_msl": null,
+       "geoid_undulation_m": -96.27,
+       "stopway": "869 x 30 (military only)",
+       "clearway": "NIL",
+       "toda_m": null,
+       "classification": "Non-instrument",
+       "approaches_published": "Visual only",
+       "approach_surfaces_table_4_1": {
+        "conical_slope": 0.05,
+        "conical_height": 75,
+        "ih_height": 45,
+        "ih_radius": 4000,
+        "app_inner_edge": 150,
+        "app_dist_thr": 60,
+        "app_div": 0.1,
+        "app_s1_len": 3000,
+        "app_s1_slope": 0.0333,
+        "transitional_slope": 0.143
+       },
+       "takeoff_climb_table_4_2": {
+        "inner_edge": 180,
+        "dist_from_rwy_end": 60,
+        "div": 0.125,
+        "final_width": 1200,
+        "final_width_turning": 1800,
+        "length": 15000,
+        "slope": 0.02
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
