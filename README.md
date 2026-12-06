@@ -1,4 +1,6 @@
-# OLS Analyzer – ICAO Annex 14
+# OLS Analyzer v0.1.0-AFPD Unit – ICAO Annex 14
+
+Developed by AFPD Unit-BIA 2026. Installation (Windows app and phone): see [docs/INSTALL.md](docs/INSTALL.md).
 
 Web app (installable PWA, phone and PC) that builds the obstacle limitation surfaces of
 **ICAO Annex 14 Vol I, 8th edition (2018), Chapter 4, Tables 4-1 and 4-2**, shows them in colour in 2D and 3D,
@@ -36,12 +38,15 @@ Not yet included: Amendment 18 OFS/OES (applicable 2030), multiple-runway mergin
 
 ```bash
 npm install
-npm run dev     # local server
-npm test        # engine unit tests
-npm run build   # static site in dist/
+npm run dev        # local server
+npm test           # engine unit tests
+npm run build      # static site in dist/
+npm run dist:win   # Windows portable .exe + zip in release/ (works from Linux too)
+npm run dist:web   # ols-analyzer-web.zip for any static https host (Netlify, Cloudflare Pages, own server)
+npm run desktop    # run the desktop app locally
 ```
 
-Deployed to GitHub Pages by `.github/workflows/pages.yml` on every push to `main`
-(enable it once in *Settings → Pages → Source: GitHub Actions*).
+GitHub Pages (optional): `.github/workflows/pages.yml` deploys on every push to `main`
+once *Settings → Pages → Source: GitHub Actions* is enabled.
 
 `ICAO Annex 14.pdf` is the reference document used for the surface dimensions.

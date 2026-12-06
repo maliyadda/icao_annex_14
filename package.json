@@ -7,25 +7,51 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "desktop": "npm run build && electron .",
+    "dist:win": "npm run build && electron-builder --win portable zip --x64",
+    "dist:web": "npm run build && cd dist && zip -qr ../ols-analyzer-web.zip ."
   },
-  "dependencies": {
+  "devDependencies": {
     "@deck.gl/core": "^9.4.2",
     "@deck.gl/layers": "^9.4.2",
     "@deck.gl/mapbox": "^9.4.2",
-    "maplibre-gl": "^6.21.0",
-    "papaparse": "^5.7.1",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
-  },
-  "devDependencies": {
     "@types/papaparse": "^5.5.2",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "maplibre-gl": "^6.21.0",
+    "papaparse": "^5.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
+  },
+  "main": "electron/main.cjs",
+  "description": "OLS Analyzer - ICAO Annex 14 obstacle limitation surfaces. Developed by AFPD Unit-BIA 2026",
+  "author": "AFPD Unit-BIA",
+  "build": {
+    "appId": "lk.bia.afpd.olsanalyzer",
+    "productName": "OLS Analyzer",
+    "artifactName": "OLS-Analyzer-${version}-AFPD-win-x64.${ext}",
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "icon": "electron/icon.png",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "OLS-Analyzer-${version}-AFPD-portable.exe"
+    }
   }
 }
