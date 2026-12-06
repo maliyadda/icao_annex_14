@@ -1,18 +1,20 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
+import pkg from './package.json';
 
 // base './' lets the built site run from any sub-path (e.g. GitHub Pages /icao_annex_14/)
 export default defineConfig({
   base: './',
+  define: { __APP_VERSION__: JSON.stringify(pkg.version) },
   plugins: [
     react(),
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'OLS Analyzer – ICAO Annex 14',
+        name: 'OLS Analyzer v' + pkg.version + '-AFPD Unit',
         short_name: 'OLS Analyzer',
-        description: 'Obstacle limitation surface analysis (ICAO Annex 14 Vol I, 8th ed.)',
+        description: 'Obstacle limitation surface analysis (ICAO Annex 14 Vol I, 8th ed.). Developed by AFPD Unit-BIA 2026',
         theme_color: '#0b3d91',
         background_color: '#ffffff',
         display: 'standalone',

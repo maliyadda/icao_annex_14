@@ -44,7 +44,7 @@ export default function App() {
   return (
     <div className="app">
       <header>
-        <div className="brand">OLS Analyzer <small>ICAO Annex 14 · 8th ed.</small></div>
+        <div className="brand">OLS Analyzer v{__APP_VERSION__}-AFPD Unit <small>ICAO Annex 14 · 8th ed.</small></div>
         <select value={icao} onChange={(e) => setIcao(e.target.value)} aria-label="Aerodrome">
           {ads.map((a) => <option key={a.icao} value={a.icao}>{a.icao} – {a.name.split(/[/(]/)[0].trim()}</option>)}
         </select>
@@ -63,7 +63,7 @@ export default function App() {
           {tab === 'obstacles' && <ObstaclesPanel model={model} results={results} setResults={setResults} onFocus={(lat, lon) => { setPick({ lat, lon }); setFlyTo({ lat, lon, n: Date.now() }); }} />}
           {tab === 'field' && <FieldPanel model={model} fix={fix} setFix={(f) => { if (f && (!fix || f.simulated)) setFlyTo({ lat: f.lat, lon: f.lon, n: f.t }); setFix(f); }} pick={pick} />}
           {tab === 'data' && <DataPanel ad={ad} all={ads} update={(n) => setAds(ads.map((a) => (a.icao === n.icao ? n : a)))} replaceAll={setAds} reset={() => setAds(AIP())} />}
-          <footer className="muted">Decision-support tool. Official assessments need surveyed data and approval by the appropriate authority.</footer>
+          <footer className="muted"><b>Developed by AFPD Unit-BIA 2026</b> · OLS Analyzer v{__APP_VERSION__}<br />Decision-support tool. Official assessments need surveyed data and approval by the appropriate authority.</footer>
         </aside>
       </main>
     </div>
